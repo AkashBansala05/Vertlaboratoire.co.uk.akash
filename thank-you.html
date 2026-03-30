@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thank You | Vert Laboratoire</title>
+  <meta name="description" content="Thank you for contacting Vert Laboratoire. We'll be in touch soon.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/main.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <style>
+    .thank-you-section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: calc(var(--space-20) + 80px) var(--space-6) var(--space-20);
+      text-align: center;
+    }
+
+    .thank-you-content {
+      max-width: 600px;
+    }
+
+    .thank-you-icon {
+      width: 80px;
+      height: 80px;
+      background-color: var(--color-primary);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto var(--space-6);
+    }
+
+    .thank-you-icon svg {
+      width: 40px;
+      height: 40px;
+      color: white;
+    }
+
+    .thank-you-title {
+      font-size: var(--text-4xl);
+      font-weight: var(--font-weight-bold);
+      color: var(--color-primary-dark);
+      margin-bottom: var(--space-4);
+    }
+
+    .thank-you-message {
+      font-size: var(--text-lg);
+      color: var(--color-gray-600);
+      margin-bottom: var(--space-8);
+      line-height: var(--line-height-relaxed);
+    }
+
+    .thank-you-next {
+      background-color: var(--color-secondary);
+      border-radius: var(--radius-lg);
+      padding: var(--space-8);
+      margin-top: var(--space-8);
+    }
+
+    .thank-you-next h3 {
+      font-size: var(--text-xl);
+      color: var(--color-primary-dark);
+      margin-bottom: var(--space-4);
+    }
+
+    .thank-you-next p {
+      color: var(--color-gray-600);
+      margin-bottom: var(--space-4);
+    }
+
+    .thank-you-actions {
+      display: flex;
+      gap: var(--space-4);
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: var(--space-8);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo">
+          <img src="images/logo.png" alt="Vert Laboratoire" class="logo-img" width="200" height="60">
+        </a>
+
+        <ul class="nav-menu">
+          <li><a href="index.html#services" class="nav-link">Services</a></li>
+          <li><a href="index.html#capabilities" class="nav-link">Capabilities</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="index.html#about" class="nav-link">About</a></li>
+          <li><a href="index.html#contact" class="nav-link nav-link-cta">Get a Quote</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- THANK YOU SECTION -->
+  <section class="thank-you-section">
+    <div class="container">
+      <div class="thank-you-content">
+        <div class="thank-you-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+
+        <h1 class="thank-you-title">Thank You!</h1>
+        <p class="thank-you-message">
+          Your quote request has been submitted successfully. Our team will review your project details and get back to you within 24 hours.
+        </p>
+
+        <div class="thank-you-next">
+          <h3>What Happens Next?</h3>
+          <p>We'll send a confirmation email to you shortly. In the meantime, feel free to explore our blog for industry insights or learn more about our manufacturing process.</p>
+        </div>
+
+        <div class="thank-you-actions">
+          <a href="blog.html" class="btn btn-secondary btn-large">Visit Our Blog</a>
+          <a href="index.html" class="btn btn-primary btn-large">Back to Homepage</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p class="copyright">© 2024 Vert Laboratoire. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
